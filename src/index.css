@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0B0F17] text-slate-100 font-sans text-sm selection:bg-blue-600/30 selection:text-blue-200 antialiased overflow-x-hidden;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  /* Refined Enterprise Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B0F17;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1E293B;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+@layer components {
+  /* Enterprise SOC Card */
+  .glass-card {
+    @apply bg-[#111827]/90 border border-slate-800 rounded-xl shadow-lg backdrop-blur-sm transition-all duration-200;
+  }
+
+  .glass-card-hover {
+    @apply glass-card hover:border-slate-700 hover:shadow-xl;
+  }
+
+  .cyber-gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-sky-300 to-indigo-400 font-semibold;
+  }
+
+  /* Professional Buttons */
+  .cyber-button-primary {
+    @apply relative inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg font-medium text-xs text-white bg-blue-600 hover:bg-blue-500 shadow-sm transition-all duration-150 active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none;
+  }
+
+  .cyber-button-secondary {
+    @apply relative inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg font-medium text-xs text-slate-200 bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-slate-600 transition-all duration-150 active:scale-[0.98] disabled:opacity-50;
+  }
+
+  .cyber-button-danger {
+    @apply relative inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg font-medium text-xs text-white bg-red-600 hover:bg-red-500 shadow-sm transition-all duration-150 active:scale-[0.98] disabled:opacity-50;
+  }
+
+  /* Professional Form Inputs */
+  .cyber-input {
+    @apply w-full bg-[#0B0F17] border border-slate-700 rounded-lg px-3.5 py-2 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500/50 transition-all duration-150;
+  }
+
+  .cyber-badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md text-xs font-semibold uppercase tracking-wider border;
+  }
+}
+
+/* Crisp subtle grid */
+.bg-grid-pattern {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
