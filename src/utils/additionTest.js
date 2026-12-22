@@ -1,4 +1,3 @@
-export function addNumbers(a, b) {
-    return a + b;
+export function addNumbers(a, c) {
+    return a + c;
 }
-// find error
